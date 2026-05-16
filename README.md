@@ -1,18 +1,33 @@
 ## BashaLink BD
 
-This repo contains the Next.js demo app in `bashalink-bd/`.
+Monorepo-style workspace containing the Next.js demo app in `bashalink-bd/`.
 
-### Run
+### Quick start
+
+Install app dependencies:
+
+```bash
+cd bashalink-bd
+npm install
+```
+
+Run the dev server (either option works):
+
 ```bash
 cd bashalink-bd
 npm run dev
 ```
 
-Or from the repo root:
 ```bash
 npm run dev
 ```
 
-### Demo credentials
-See `bashalink-bd/README.md`.
+Open `http://localhost:3000`.
 
+### App docs
+
+See `bashalink-bd/README.md` for:
+
+- Feature list + routes
+- Demo credentials
+- Notes about `localStorage` persistence
