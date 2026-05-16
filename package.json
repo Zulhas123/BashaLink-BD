@@ -1,0 +1,11 @@
+{
+  "name": "bashalink-bd-workspace",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix bashalink-bd run dev",
+    "lint": "npm --prefix bashalink-bd run lint",
+    "build": "npm --prefix bashalink-bd run build",
+    "start": "npm --prefix bashalink-bd run start"
+  }
+}
+

@@ -1,0 +1,12 @@
+**/node_modules/
+**/.next/
+**/.next-*/
+**/.next-out/
+**/.turbo/
+**/dist/
+**/out/
+.npm-cache/
+.DS_Store
+Thumbs.db
+*.log
+
